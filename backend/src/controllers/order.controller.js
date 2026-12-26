@@ -10,8 +10,6 @@ const {
 } = require('../services/notification.service');
 const { isValidMobile, sanitizePositiveNumber } = require('../utils/validators');
 
-const FREE_DELIVERY_THRESHOLD = 399;
-const STANDARD_DELIVERY_FEE = 30;
 const CANCELLABLE_STATUSES = ['Pending', 'Accepted', 'Preparing'];
 
 function hashCancelToken(rawToken) {
@@ -237,7 +235,7 @@ async function placeOrder(req, res, next) {
       }
 
       subtotal = Math.round(subtotal * 100) / 100;
-      const deliveryFee = subtotal >= FREE_DELIVERY_THRESHOLD ? 0 : STANDARD_DELIVERY_FEE;
+      const deliveryFee = 0;
       const totalAmount = Math.round((subtotal + deliveryFee) * 100) / 100;
 
       // 3. Generate unique order code via sequence

@@ -88,7 +88,7 @@ async function sendOwnerOrderEmail({ order, items }) {
 
         <div style="margin-top:18px;text-align:right;font-size:15px;">
           <p style="margin:4px 0;color:#64748b;">Subtotal: ${formatINR(order.subtotal)}</p>
-          <p style="margin:4px 0;color:#64748b;">Delivery Fee: ${Number(order.delivery_fee) === 0 ? 'FREE' : formatINR(order.delivery_fee)}</p>
+          <p style="margin:4px 0;color:#64748b;">Delivery Fee: <span style="color:#16a34a;font-weight:700;">FREE</span></p>
           <p style="margin:8px 0 0;font-size:20px;font-weight:700;color:#15803d;">Total: ${formatINR(order.total_amount)}</p>
         </div>
       </div>

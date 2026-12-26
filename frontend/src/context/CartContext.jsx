@@ -1,5 +1,4 @@
 import { createContext, useCallback, useContext, useMemo, useState } from 'react';
-import { FREE_DELIVERY_THRESHOLD, STANDARD_DELIVERY_FEE } from '../lib/format';
 
 const CART_STORAGE_KEY = 'freshbasket_cart_v1';
 const CartContext = createContext(null);
@@ -114,13 +113,9 @@ export function CartProvider({ children }) {
       Math.round(
         items.reduce((sum, i) => sum + Number(i.pricePerKg) * Number(i.quantityKg), 0) * 100
       ) / 100;
-    const deliveryFee =
-      subtotal === 0 || subtotal >= FREE_DELIVERY_THRESHOLD ? 0 : STANDARD_DELIVERY_FEE;
+    const deliveryFee = 0;
     const grandTotal = Math.round((subtotal + deliveryFee) * 100) / 100;
-    const freeDeliveryGap = Math.max(
-      0,
-      Math.round((FREE_DELIVERY_THRESHOLD - subtotal) * 100) / 100
-    );
+    const freeDeliveryGap = 0;
     return { itemCount, totalWeightKg, subtotal, deliveryFee, grandTotal, freeDeliveryGap };
   }, [items]);
 

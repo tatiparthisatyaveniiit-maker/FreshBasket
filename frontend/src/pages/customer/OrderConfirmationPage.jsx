@@ -181,7 +181,7 @@ export default function OrderConfirmationPage() {
             </div>
             <div className="flex justify-between text-slate-600">
               <span>Delivery Fee</span>
-              <span className="font-semibold text-fresh-700">
+              <span className="font-bold text-green-600">
                 {order.deliveryFee === 0 ? 'FREE' : formatINR(order.deliveryFee)}
               </span>
             </div>

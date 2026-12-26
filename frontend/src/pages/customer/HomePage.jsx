@@ -105,7 +105,7 @@ export default function HomePage() {
               </div>
               <div>
                 <p className="font-display text-2xl font-bold text-fresh-800">Free</p>
-                <p className="text-xs font-medium text-slate-500">Delivery over ₹399</p>
+                <p className="text-xs font-medium text-slate-500">Delivery on all orders</p>
               </div>
             </div>
           </div>
@@ -283,7 +283,7 @@ export default function HomePage() {
                 Fill your kitchen basket with goodness today
               </h2>
               <p className="mt-2 text-sm text-fresh-100 sm:text-base">
-                Free delivery on orders above ₹399. Handpicked, packed with care, and delivered straight to your door.
+                Free delivery on all orders. Handpicked, packed with care, and delivered straight to your door.
               </p>
             </div>
             <Link

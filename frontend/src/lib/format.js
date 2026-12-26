@@ -158,6 +158,4 @@ export function handleImageError(e, unitLabel = 'kg') {
   img.src = getFallbackImage(unitLabel);
 }
 
-export const FREE_DELIVERY_THRESHOLD = 399;
-export const STANDARD_DELIVERY_FEE = 30;
 export const EXPECTED_DELIVERY_TIME = '5:00 PM';

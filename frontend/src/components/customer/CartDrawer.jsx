@@ -17,9 +17,7 @@ export default function CartDrawer() {
     drawerOpen,
     setDrawerOpen,
     subtotal,
-    deliveryFee,
     grandTotal,
-    freeDeliveryGap,
     updateQuantity,
     removeItem,
   } = useCart();
@@ -53,10 +51,8 @@ export default function CartDrawer() {
         </div>
 
         {items.length > 0 && (
-          <div className="border-b border-sun-200 bg-sun-50 px-5 py-2.5 text-xs font-medium text-amber-900">
-            {freeDeliveryGap > 0
-              ? `Add ${formatINR(freeDeliveryGap)} more for FREE doorstep delivery!`
-              : '🎉 You unlocked FREE doorstep delivery!'}
+          <div className="border-b border-green-200 bg-green-50 px-5 py-2.5 text-xs font-medium text-green-800">
+            🎉 FREE doorstep delivery on all orders!
           </div>
         )}
 
@@ -150,10 +146,8 @@ export default function CartDrawer() {
                 <span className="font-semibold text-slate-900">{formatINR(subtotal)}</span>
               </div>
               <div className="flex justify-between text-slate-600">
-                <span>Delivery</span>
-                <span className="font-semibold text-fresh-700">
-                  {deliveryFee === 0 ? 'FREE' : formatINR(deliveryFee)}
-                </span>
+                <span>Delivery Charges</span>
+                <span className="font-bold text-green-600">FREE</span>
               </div>
               <div className="flex justify-between border-t border-slate-100 pt-2 text-base font-extrabold text-slate-900">
                 <span>Grand Total</span>

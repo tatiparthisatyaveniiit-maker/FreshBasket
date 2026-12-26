@@ -17,9 +17,7 @@ export default function CartPage() {
     itemCount,
     totalWeightKg,
     subtotal,
-    deliveryFee,
     grandTotal,
-    freeDeliveryGap,
     updateQuantity,
     removeItem,
     clearCart,
@@ -151,10 +149,8 @@ export default function CartPage() {
           <div className="sticky top-28 rounded-3xl border border-fresh-100 bg-white p-6 shadow-card">
             <h2 className="font-display text-xl font-bold text-fresh-950">Order Summary</h2>
 
-            <div className="mt-4 rounded-2xl bg-sun-50 px-4 py-3 text-xs font-semibold text-amber-900 border border-sun-200">
-              {freeDeliveryGap > 0
-                ? `Add ${formatINR(freeDeliveryGap)} more to unlock FREE delivery!`
-                : '🎉 Awesome! Your order qualifies for FREE delivery.'}
+            <div className="mt-4 rounded-2xl bg-green-50 px-4 py-3 text-xs font-semibold text-green-800 border border-green-200">
+              🎉 FREE delivery on all orders!
             </div>
 
             <div className="mt-5 space-y-3 text-sm">
@@ -174,10 +170,8 @@ export default function CartPage() {
                 <span className="font-semibold text-slate-900">{formatINR(subtotal)}</span>
               </div>
               <div className="flex justify-between text-slate-600">
-                <span>Delivery Fee</span>
-                <span className="font-semibold text-fresh-700">
-                  {deliveryFee === 0 ? 'FREE' : formatINR(deliveryFee)}
-                </span>
+                <span>Delivery Charges</span>
+                <span className="font-bold text-green-600">FREE</span>
               </div>
               <div className="flex justify-between border-t border-slate-100 pt-3 text-lg font-extrabold text-slate-900">
                 <span>Grand Total</span>

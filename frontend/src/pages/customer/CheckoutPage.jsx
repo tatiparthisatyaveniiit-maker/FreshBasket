@@ -21,7 +21,7 @@ function makeIdempotencyKey() {
 }
 
 export default function CheckoutPage() {
-  const { items, subtotal, deliveryFee, grandTotal, clearCart } = useCart();
+  const { items, subtotal, grandTotal, clearCart } = useCart();
   const { showToast } = useToast();
   const navigate = useNavigate();
 
@@ -280,9 +280,7 @@ export default function CheckoutPage() {
               </div>
               <div className="flex justify-between text-slate-600">
                 <span>Delivery Fee</span>
-                <span className="font-semibold text-fresh-700">
-                  {deliveryFee === 0 ? 'FREE' : formatINR(deliveryFee)}
-                </span>
+                <span className="font-bold text-green-600">FREE</span>
               </div>
               <div className="flex justify-between border-t border-slate-100 pt-3 text-xl font-extrabold text-slate-900">
                 <span>Total Amount</span>
